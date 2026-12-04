@@ -1,0 +1,131 @@
+.start{
+    text-align: center;
+    background-color: rgb(63, 63, 173);
+    border-radius: 10px;
+    padding: 15px;
+    margin: auto;
+}
+.start h1{
+    color: white;
+}
+.start h2{
+    color:rgb(113, 113, 211);
+}
+.start a{
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+.secound{
+    background-color: rgb(241, 236, 236);
+    border-radius: 10px;
+}
+.container img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 10;
+}
+.container button{
+    background-color: rgb(63, 63, 173);
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+.container h1{
+    color: rgb(63, 63, 173);
+}
+.third h1{
+    color: rgb(63, 63, 173) ;
+}
+.third{
+     background-color: rgb(241, 236, 236);
+}
+.skill1 h4{
+    color: rgb(113, 113, 211);
+}
+.skill1{
+    background-color: aliceblue;
+    padding: 30px;
+    border-radius: 20px;
+    margin: auto;
+}
+.skill2 h4{
+    color: rgb(113, 113, 211);
+}
+.skill2{
+    background-color: aliceblue;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+.skill3 h4{
+    color: rgb(113, 113, 211);
+}
+.skill3{
+    background-color: aliceblue;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+.skill4 h4{
+    color: rgb(113, 113, 211);
+}
+.skill4{
+    background-color: aliceblue;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+.fourth{
+    background-color: rgb(241, 236, 236); 
+}
+.fourth h1{
+     color: rgb(63, 63, 173) ;
+}
+.experience1{
+     background-color: aliceblue;
+     padding: 10px;
+     border-radius: 20px;
+     border: 3px solid blue;
+}
+.experience1 img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.experience2{
+     background-color: aliceblue;
+     padding: 10px;
+     border-radius: 20px;
+     border: 3px solid blue;
+}
+.experience2 img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.contact{
+    background-color:  rgb(63, 63, 173);
+    border-radius: 10px;
+    margin: auto;
+}
+.contact h2{
+    color: white;
+}
+.contact p{
+    color: white;
+}
+.contact button{
+    border-radius: 5px;
+    color: white;
+    background-color: rgb(80, 80, 150);
+    padding: 6px;
+}
